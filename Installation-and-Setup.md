@@ -8,3 +8,10 @@ After installing MultiConnect, run multiconnect.exe. You should see the prompt `
 
 ### Finding your IPv6 address
 
+Open a new terminal (cmd) and type in `ipconfig` and press enter. You should see a lot of different things, but don't worry, we're only here for one thing and it's easy to find. Among the info, find the IPv6 value. Next to it, you should see something like this: `2001:0db8:0000:0000:0000:8a2e:0370:7334` (look for this format. your numbers will be different). This is the address you'll need, so copy it down.
+
+### Activating the local server
+
+After you have this, paste it in the prompt and press Enter. If all went well, you should see a few lines appear. Find the line that tells you where uvicorn is running. It should be a web address that looks like this: http://[(your ipv6 address)]:(the port it is running on. by default, this is 1441). This is how you communicate with the computer that is hosting MultiConnect. To use this, simply enter the url into either your web browser or another program if you are using this for one.
+
+And you're done! If everything is working correctly, the url should lead you to a page that displays "Hello, world!" and your console should react. (Do not close it until you're done using MultiConnect!). To view all commands, add a /docs to the url. An automatically generated page should appear with details on the available commands.
