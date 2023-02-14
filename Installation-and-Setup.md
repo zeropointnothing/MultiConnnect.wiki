@@ -17,3 +17,9 @@ After you have this, paste it in the prompt and press Enter. If all went well, y
 And you're done! If everything is working correctly, the url should lead you to a page that displays "Hello, world!" and your console should react. (Do not close it until you're done using MultiConnect!). To view all commands, add a /docs to the url. An automatically generated page should appear with details on the available commands.
 
 NOTE: Do not share the URL to anyone you do not trust! If they can connect to it, they will be able to make remote actions against your will!
+
+# MCGUI
+
+mcgui is MultiConnect's partner program and is used to give interaction with the host computer a nicer, more modern look than just json data in a terminal.
+
+Connecting to your host pc using mcgui is simple. Just enter the URL you'd normal enter into the webbrowser and click 'CONNECT'. If all is successful, you should see the button change to 'RUN COMMAND' and two new fields appear. After that, simply enter your command (WITHOUT THE SLASH) into the first field and your arguments in the second field. Remember, arguments are separated by & symbols. (Note, you do not have to put in the ?. This is accounted for already.)
