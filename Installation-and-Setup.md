@@ -23,3 +23,5 @@ NOTE: Do not share the URL to anyone you do not trust! If they can connect to it
 mcgui is MultiConnect's partner program and is used to give interaction with the host computer a nicer, more modern look than just json data in a terminal.
 
 Connecting to your host pc using mcgui is simple. Just enter the URL you'd normal enter into the webbrowser and click 'CONNECT'. If all is successful, you should see the button change to 'RUN COMMAND' and two new fields appear. After that, simply enter your command (WITHOUT THE SLASH) into the first field and your arguments in the second field. Remember, arguments are separated by & symbols. (Note, you do not have to put in the ?. This is accounted for already.)
+
+DEV NOTE: For anyone modifying this program, if you change the root response, make sure to change it in mcgui as well. It uses the response to verify that the host is responding, and it is actually MultiConnect at the other end.
